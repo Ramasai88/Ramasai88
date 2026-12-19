@@ -20,75 +20,61 @@
   <img src="https://komarev.com/ghpvc/?username=Ramasai88&style=for-the-badge&color=7C3AED" alt="Profile views" />
 </p><p align="center">
   <i>Learning by building, solving problems, and turning ideas into software.</i>
-</p>👨‍💻 A Little About Me
+</p>👨‍💻 About Me
 <p align="center">
-  <b>Computer Science student at KL University</b><br />
-  I build practical software, explore intelligent applications, and enjoy understanding how products work end to end.
+  <strong>Computer Science student · KL University</strong><br />
+  I like building software that connects a useful interface, a dependable backend, and intelligent features into one complete product.
 </p><table>
   <tr>
-    <td align="center" width="33%">
-      <h3>💻 BUILD</h3>
-      <sub>Frontend experiences and backend services</sub>
+    <td width="58%" valign="top">
+      <p><sub><b>MY APPROACH</b></sub></p>
+      <h3>From idea to working software.</h3>
+      <p>I work across the application lifecycle — shaping React interfaces, building Java and Spring Boot services, and connecting the pieces into practical applications.</p>
+      <p>I learn best by building, testing ideas, and improving projects through hands-on work.</p>
     </td>
-    <td align="center" width="33%">
-      <h3>🧠 EXPLORE</h3>
-      <sub>RAG, AI-powered applications, and intelligent systems</sub>
-    </td>
-    <td align="center" width="33%">
-      <h3>🔐 INVESTIGATE</h3>
-      <sub>Application security and email authentication</sub>
+    <td width="42%" valign="top">
+      <p><sub><b>AREAS I KEEP EXPLORING</b></sub></p>
+      <p>🧠 <strong>Applied AI</strong><br /><sub>RAG · Document question answering</sub></p>
+      <p>🛡️ <strong>Digital trust</strong><br /><sub>Spam detection · SPF · DKIM · DMARC</sub></p>
+      <p>⚙️ <strong>Product engineering</strong><br /><sub>React · Java · Spring Boot</sub></p>
     </td>
   </tr>
-</table><p align="center">
-  <img src="https://img.shields.io/badge/Frontend-React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="Frontend: React" />
-  <img src="https://img.shields.io/badge/Backend-Java%20%7C%20Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Backend: Java and Spring Boot" />
-  <img src="https://img.shields.io/badge/Interests-RAG%20%7C%20Security-8B5CF6?style=flat-square" alt="Interests: RAG and security" />
-</p>🚀 Projects I'm Proud Of
-<p align="center">
-  <sub>Three projects. Three different problem spaces — intelligent information retrieval, email trust, and digital learning.</sub>
-</p><table>
+</table>🚀 Featured Projects
+<p align="center"><sub>Three different problem spaces, approached through practical software.</sub></p><table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="32%" valign="top">
+      <p><sub><b>01 / APPLIED AI</b></sub></p>
       <h3>🤖 Intelligent Hybrid RAG</h3>
-      <p><b>Multi-document question answering with a traditional hybrid RAG approach.</b></p>
-      <p>Retrieves relevant information from supplied documents and uses that context to support grounded answers from an LLM.</p>
-      <p>
-        <img src="https://img.shields.io/badge/MULTI--DOCUMENT_Q%26A-6D5DFB?style=flat-square" alt="Multi-document question answering" />
-        <img src="https://img.shields.io/badge/HYBRID_RETRIEVAL-1F6FEB?style=flat-square" alt="Hybrid retrieval" />
-        <img src="https://img.shields.io/badge/RAG-0E8A6D?style=flat-square" alt="Retrieval augmented generation" />
-      </p>
-      <a href="https://github.com/Ramasai88/Intelligent-Hybrid-RAG">
-        <img src="https://img.shields.io/badge/EXPLORE_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore Intelligent Hybrid RAG" />
-      </a>
+      <a href="https://github.com/Ramasai88/Intelligent-Hybrid-RAG"><img src="https://img.shields.io/badge/OPEN_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Open Intelligent Hybrid RAG" /></a>
     </td>
-    <td width="50%" valign="top">
-      <h3>🛡️ Email Spam Detection &amp; Authentication</h3>
-      <p><b>Email classification combined with sender-domain authentication analysis.</b></p>
-      <p>Goes beyond spam detection by considering SPF authorization, DKIM signatures, and DMARC alignment and policy — useful signals when evaluating spoofing and phishing risks.</p>
-      <p>
-        <img src="https://img.shields.io/badge/SPAM_DETECTION-6D5DFB?style=flat-square" alt="Spam detection" />
-        <img src="https://img.shields.io/badge/SPF-0E8A6D?style=flat-square" alt="SPF" />
-        <img src="https://img.shields.io/badge/DKIM-0E8A6D?style=flat-square" alt="DKIM" />
-        <img src="https://img.shields.io/badge/DMARC-0E8A6D?style=flat-square" alt="DMARC" />
-      </p>
-      <a href="https://github.com/Ramasai88/Email-Spam-Detection">
-        <img src="https://img.shields.io/badge/EXPLORE_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore Email Spam Detection" />
-      </a>
+    <td valign="top">
+      <p><strong>Ask questions across multiple documents.</strong></p>
+      <p>Uses a traditional hybrid Retrieval-Augmented Generation approach to retrieve relevant information from supplied documents and provide context for an LLM-generated answer.</p>
+      <p><sub><b>CORE IDEAS</b> &nbsp; Document retrieval · Hybrid search · Context-grounded Q&amp;A</sub></p>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="32%" valign="top">
+      <p><sub><b>02 / EMAIL SECURITY</b></sub></p>
+      <h3>🛡️ Email Spam Detection &amp; Authentication</h3>
+      <a href="https://github.com/Ramasai88/Email-Spam-Detection"><img src="https://img.shields.io/badge/OPEN_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Open Email Spam Detection" /></a>
+    </td>
+    <td valign="top">
+      <p><strong>Looks beyond the email's text to examine sender trust.</strong></p>
+      <p>Combines spam detection with email-authentication checks, bringing message-level analysis together with domain-level signals that help assess spoofing and phishing risk.</p>
+      <p><sub><b>CORE IDEAS</b> &nbsp; Spam classification · SPF authorization · DKIM signatures · DMARC alignment and policy</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" valign="top">
+      <p><sub><b>03 / DIGITAL LEARNING</b></sub></p>
       <h3>🎓 Capacity Connect</h3>
-      <p><b>A digital capacity-building and learning management platform.</b></p>
-      <p>Designed to bring learning, training, and competency-development activities into a more organised, centralised digital experience.</p>
-      <p>
-        <img src="https://img.shields.io/badge/CAPACITY_BUILDING-6D5DFB?style=flat-square" alt="Capacity building" />
-        <img src="https://img.shields.io/badge/LEARNING_MANAGEMENT-1F6FEB?style=flat-square" alt="Learning management" />
-        <img src="https://img.shields.io/badge/TRAINING_%26_DEVELOPMENT-0E8A6D?style=flat-square" alt="Training and development" />
-      </p>
-      <a href="https://github.com/search?q=user%3ARamasai88+Capacity+Connect&type=repositories">
-        <img src="https://img.shields.io/badge/EXPLORE_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Find Capacity Connect" />
-      </a>
+      <a href="https://github.com/search?q=user%3ARamasai88+Capacity+Connect&type=repositories"><img src="https://img.shields.io/badge/FIND_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Find Capacity Connect" /></a>
+    </td>
+    <td valign="top">
+      <p><strong>A digital capacity-building and learning-management platform.</strong></p>
+      <p>Brings learning, training, and competency-development activities into a more organised digital experience.</p>
+      <p><sub><b>CORE IDEAS</b> &nbsp; Capacity building · Learning management · Training and development</sub></p>
     </td>
   </tr>
 </table>📚 More from My GitHub
@@ -103,14 +89,16 @@ A C programming repository containing implementations of Design and Analysis of 
     <img src="https://img.shields.io/badge/ALL%20REPOSITORIES-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" />
   </a>
 </p>🧰 Tech Stack & Tools
-<table>
+<p align="center"><sub>Grouped by the role each technology plays in the applications I build.</sub></p><table>
   <tr>
     <td width="50%" valign="top" align="center">
+      <p><sub><b>01 · LANGUAGE LAYER</b></sub></p>
       <h3>⌨️ Programming Languages</h3>
       <img src="https://skillicons.dev/icons?i=java,js,ts,python,c&theme=dark" alt="Java, JavaScript, TypeScript, Python, C" />
       <p><sub>Java · JavaScript · TypeScript · Python · C</sub></p>
     </td>
     <td width="50%" valign="top" align="center">
+      <p><sub><b>02 · USER INTERFACE</b></sub></p>
       <h3>🎨 Frontend Frameworks &amp; UI</h3>
       <img src="https://skillicons.dev/icons?i=react,redux,html,css,tailwind&theme=dark" alt="React, Redux, HTML, CSS, Tailwind CSS" />
       <p><sub>React · Redux · HTML5 · CSS3 · Tailwind CSS</sub></p>
@@ -118,25 +106,29 @@ A C programming repository containing implementations of Design and Analysis of 
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
+      <p><sub><b>03 · APPLICATION LAYER</b></sub></p>
       <h3>⚙️ Backend Frameworks</h3>
       <img src="https://skillicons.dev/icons?i=spring&theme=dark" alt="Spring" />
       <p><sub>Spring Boot · Spring Security</sub></p>
     </td>
     <td width="50%" valign="top" align="center">
-      <h3>🗄️ Databases</h3>
-      <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
-      <p><sub>MySQL</sub></p>
+      <p><sub><b>04 · DATA LAYER</b></sub></p>
+      <h3>🗄️ Databases &amp; Backend Services</h3>
+      <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase&theme=dark" alt="MySQL, PostgreSQL, Supabase" />
+      <p><sub>MySQL · PostgreSQL · Supabase</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
+      <p><sub><b>05 · CLOUD &amp; DELIVERY</b></sub></p>
       <h3>☁️ Cloud &amp; DevOps</h3>
-      <img src="https://skillicons.dev/icons?i=aws,docker&theme=dark" alt="AWS and Docker" />
-      <p><sub>AWS · Docker</sub></p>
+      <img src="https://skillicons.dev/icons?i=aws,docker,githubactions&theme=dark" alt="AWS, Docker, GitHub Actions" />
+      <p><sub>AWS · Docker · GitHub Actions</sub></p>
     </td>
     <td width="50%" valign="top" align="center">
+      <p><sub><b>06 · EVERYDAY WORKFLOW</b></sub></p>
       <h3>🛠️ Developer Tools</h3>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter&theme=dark" alt="Git, GitHub, Visual Studio Code, Jupyter" />
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter&theme=dark" alt="Git, GitHub, VS Code, Jupyter" />
       <p><sub>Git · GitHub · VS Code · Jupyter Notebook</sub></p>
     </td>
   </tr>
@@ -165,19 +157,28 @@ A C programming repository containing implementations of Design and Analysis of 
          width="100%"
          alt="Animated GitHub contribution snake" />
   </picture>
-</p>🌐 Find Me on GitHub
+<h3 align="center">🌐 Connect With Me</h3>
+
 <p align="center">
   <a href="https://github.com/Ramasai88">
-    <img src="https://img.shields.io/badge/GitHub-Ramasai88-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+    <img src="https://img.shields.io/badge/GitHub-Ramasai88-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
   </a>
+
   <a href="https://github.com/Ramasai88?tab=repositories">
-    <img src="https://img.shields.io/badge/All%20Repositories-Explore-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" />
+    <img src="https://img.shields.io/badge/All%20Repositories-Explore-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="All Repositories" />
   </a>
-</p><p align="center">
+
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
+  </a>
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:312E81,100:7C3AED&height=120&section=footer"
        width="100%"
        alt="Dark purple wave footer" />
-</p><p align="center">
-  <b>Thanks for visiting my profile!</b><br />
-  <sub><code>while (learning) { build(); improve(); repeat(); }</code></sub>
+</p>
+
+<p align="center">
+  <sub>while (learning) { build(); improve(); repeat(); }</sub>
 </p>
