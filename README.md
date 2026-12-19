@@ -20,51 +20,78 @@
   <img src="https://komarev.com/ghpvc/?username=Ramasai88&style=for-the-badge&color=7C3AED" alt="Profile views" />
 </p><p align="center">
   <i>Learning by building, solving problems, and turning ideas into software.</i>
-</p>👨‍💻 About Me
-I'm a Computer Science student at KL University interested in building practical software across frontend, backend, and AI-powered application development.
-- 💻 I work with Java, Spring Boot, JavaScript, and React.
-- 🔐 I'm interested in application security and email authentication mechanisms.
-- 🧠 I'm exploring AI, Retrieval-Augmented Generation (RAG), and intelligent systems.
-- 🛠️ I enjoy understanding how complete applications work — from the user interface to backend services.
-- 🚀 I use projects and consistent practice to strengthen my engineering skills.
-🚀 Featured Projects
+</p>👨‍💻 A Little About Me
 <p align="center">
-  <b>Projects that represent the areas I enjoy exploring: AI, security, and practical software platforms.</b>
-</p>🤖 01. Retrieval-Augmented Generation (RAG)
-An AI project built around the Retrieval-Augmented Generation approach: retrieving relevant information from an external knowledge source and using that context to support an LLM's response.
-- Core focus: Retrieval-grounded question answering.
-- Engineering theme: Connecting information retrieval with generative AI.
-- Why it stands out: It explores how an AI application can use relevant supplied knowledge rather than depending only on a model's pre-trained knowledge.
-<p>
-  <a href="https://github.com/Ramasai88/Intelligent-Hybrid-RAG">
-    <img src="https://img.shields.io/badge/VIEW%20RAG%20PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Find RAG project" />
-  </a>
-  <img src="https://img.shields.io/badge/FOCUS-Retrieval%20%2B%20LLMs-1F6FEB?style=for-the-badge" alt="Retrieval and LLMs" />
-</p>🛡️ 02. Email Spam Detection & Authentication Analysis
-More than a traditional spam-versus-ham classifier. This project also considers email authentication signals, bringing message-level analysis together with checks around the domain's email-authentication configuration.
-- Spam detection: Identify suspicious or unwanted email messages.
-- SPF: Check whether the sending infrastructure is authorised by the sender domain's SPF policy.
-- DKIM: Consider the cryptographic signature used to verify message integrity and domain association.
-- DMARC: Consider domain alignment and the policy published by the sender domain.
-- Why it stands out: It looks beyond the email's text and considers whether the sender identity is authenticated — an important layer when evaluating spoofing and phishing risks.
-<p>
-  <a href="https://github.com/Ramasai88/Email-Spam-Detection">
-    <img src="https://img.shields.io/badge/VIEW%20EMAIL%20SECURITY%20PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Find email security project" />
-  </a>
-  <img src="https://img.shields.io/badge/SPF-Authentication-0E8A6D?style=for-the-badge" alt="SPF" />
-  <img src="https://img.shields.io/badge/DKIM-Signatures-0E8A6D?style=for-the-badge" alt="DKIM" />
-  <img src="https://img.shields.io/badge/DMARC-Policy-0E8A6D?style=for-the-badge" alt="DMARC" />
-</p>🎓 03. Capacity Connect
-A digital capacity-building and learning management platform focused on making learning, training, and competency development more organised through a centralised digital experience.
-- Core focus: Digital capacity building and learning management.
-- Problem space: Helping organise learning and development activities in one platform.
-- Why it stands out: It applies software development to a practical education, training, and organisational-development use case.
-<p>
-  <a href="https://github.com/search?q=user%3ARamasai88+Capacity+Connect&type=repositories">
-    <img src="https://img.shields.io/badge/VIEW%20CAPACITY%20CONNECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Find Capacity Connect project" />
-  </a>
-  <img src="https://img.shields.io/badge/FOCUS-Learning%20%26%20Development-1F6FEB?style=for-the-badge" alt="Learning and development" />
-</p>📚 More from My GitHub
+  <b>Computer Science student at KL University</b><br />
+  I build practical software, explore intelligent applications, and enjoy understanding how products work end to end.
+</p><table>
+  <tr>
+    <td align="center" width="33%">
+      <h3>💻 BUILD</h3>
+      <sub>Frontend experiences and backend services</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>🧠 EXPLORE</h3>
+      <sub>RAG, AI-powered applications, and intelligent systems</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>🔐 INVESTIGATE</h3>
+      <sub>Application security and email authentication</sub>
+    </td>
+  </tr>
+</table><p align="center">
+  <img src="https://img.shields.io/badge/Frontend-React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="Frontend: React" />
+  <img src="https://img.shields.io/badge/Backend-Java%20%7C%20Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Backend: Java and Spring Boot" />
+  <img src="https://img.shields.io/badge/Interests-RAG%20%7C%20Security-8B5CF6?style=flat-square" alt="Interests: RAG and security" />
+</p>🚀 Projects I'm Proud Of
+<p align="center">
+  <sub>Three projects. Three different problem spaces — intelligent information retrieval, email trust, and digital learning.</sub>
+</p><table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 Intelligent Hybrid RAG</h3>
+      <p><b>Multi-document question answering with a traditional hybrid RAG approach.</b></p>
+      <p>Retrieves relevant information from supplied documents and uses that context to support grounded answers from an LLM.</p>
+      <p>
+        <img src="https://img.shields.io/badge/MULTI--DOCUMENT_Q%26A-6D5DFB?style=flat-square" alt="Multi-document question answering" />
+        <img src="https://img.shields.io/badge/HYBRID_RETRIEVAL-1F6FEB?style=flat-square" alt="Hybrid retrieval" />
+        <img src="https://img.shields.io/badge/RAG-0E8A6D?style=flat-square" alt="Retrieval augmented generation" />
+      </p>
+      <a href="https://github.com/Ramasai88/Intelligent-Hybrid-RAG">
+        <img src="https://img.shields.io/badge/EXPLORE_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore Intelligent Hybrid RAG" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ Email Spam Detection &amp; Authentication</h3>
+      <p><b>Email classification combined with sender-domain authentication analysis.</b></p>
+      <p>Goes beyond spam detection by considering SPF authorization, DKIM signatures, and DMARC alignment and policy — useful signals when evaluating spoofing and phishing risks.</p>
+      <p>
+        <img src="https://img.shields.io/badge/SPAM_DETECTION-6D5DFB?style=flat-square" alt="Spam detection" />
+        <img src="https://img.shields.io/badge/SPF-0E8A6D?style=flat-square" alt="SPF" />
+        <img src="https://img.shields.io/badge/DKIM-0E8A6D?style=flat-square" alt="DKIM" />
+        <img src="https://img.shields.io/badge/DMARC-0E8A6D?style=flat-square" alt="DMARC" />
+      </p>
+      <a href="https://github.com/Ramasai88/Email-Spam-Detection">
+        <img src="https://img.shields.io/badge/EXPLORE_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore Email Spam Detection" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🎓 Capacity Connect</h3>
+      <p><b>A digital capacity-building and learning management platform.</b></p>
+      <p>Designed to bring learning, training, and competency-development activities into a more organised, centralised digital experience.</p>
+      <p>
+        <img src="https://img.shields.io/badge/CAPACITY_BUILDING-6D5DFB?style=flat-square" alt="Capacity building" />
+        <img src="https://img.shields.io/badge/LEARNING_MANAGEMENT-1F6FEB?style=flat-square" alt="Learning management" />
+        <img src="https://img.shields.io/badge/TRAINING_%26_DEVELOPMENT-0E8A6D?style=flat-square" alt="Training and development" />
+      </p>
+      <a href="https://github.com/search?q=user%3ARamasai88+Capacity+Connect&type=repositories">
+        <img src="https://img.shields.io/badge/EXPLORE_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Find Capacity Connect" />
+      </a>
+    </td>
+  </tr>
+</table>📚 More from My GitHub
 Alongside my featured applications, I also maintain coursework and programming-practice repositories.
 🧩 Design and Analysis of Algorithms
 A C programming repository containing implementations of Design and Analysis of Algorithms topics, including graph algorithms, backtracking, dynamic programming, greedy methods, and string-matching approaches.
@@ -76,19 +103,44 @@ A C programming repository containing implementations of Design and Analysis of 
     <img src="https://img.shields.io/badge/ALL%20REPOSITORIES-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" />
   </a>
 </p>🧰 Tech Stack & Tools
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,js,react,html,css,tailwind,python,mysql,c,git,github,vscode&theme=dark"
-       alt="Java, Spring, JavaScript, React, HTML, CSS, Tailwind, Python, MySQL, Git, GitHub, and VS Code icons" />
-</p><p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</p>📊 GitHub Overview
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>⌨️ Programming Languages</h3>
+      <img src="https://skillicons.dev/icons?i=java,js,ts,python,c&theme=dark" alt="Java, JavaScript, TypeScript, Python, C" />
+      <p><sub>Java · JavaScript · TypeScript · Python · C</sub></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>🎨 Frontend Frameworks &amp; UI</h3>
+      <img src="https://skillicons.dev/icons?i=react,redux,html,css,tailwind&theme=dark" alt="React, Redux, HTML, CSS, Tailwind CSS" />
+      <p><sub>React · Redux · HTML5 · CSS3 · Tailwind CSS</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>⚙️ Backend Frameworks</h3>
+      <img src="https://skillicons.dev/icons?i=spring&theme=dark" alt="Spring" />
+      <p><sub>Spring Boot · Spring Security</sub></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>🗄️ Databases</h3>
+      <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
+      <p><sub>MySQL</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>☁️ Cloud &amp; DevOps</h3>
+      <img src="https://skillicons.dev/icons?i=aws,docker&theme=dark" alt="AWS and Docker" />
+      <p><sub>AWS · Docker</sub></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>🛠️ Developer Tools</h3>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter&theme=dark" alt="Git, GitHub, Visual Studio Code, Jupyter" />
+      <p><sub>Git · GitHub · VS Code · Jupyter Notebook</sub></p>
+    </td>
+  </tr>
+</table>📊 GitHub Overview
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Ramasai88&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9"
        height="170"
