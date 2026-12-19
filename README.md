@@ -1,122 +1,84 @@
-<h1 align="center">Hi 👋, I'm Ramasai</h1>
-<h3 align="center">BTech Student | AI & ML Enthusiast | Backend Developer (Java & Spring Boot)</h3>
-
+<!--
+  Profile README for: https://github.com/Ramasai88
+  Place this file in a public repository named exactly: Ramasai88
+--><p align="center">
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Animated developer banner" width="100%" />
+</p><h1 align="center">Hey, I'm Rama Sai 👋</h1><p align="center">
+  <a href="https://github.com/Ramasai88">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Full-Stack+Developer+in+Progress;Exploring+AI%2C+RAG+%26+Intelligent+Systems;Building+Projects+that+Solve+Real+Problems" alt="Typing introduction" />
+  </a>
+</p><p align="center">
+  <a href="https://github.com/Ramasai88?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-My%20Repositories-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
+  </a>
+  <a href="https://github.com/Ramasai88?tab=followers">
+    <img src="https://img.shields.io/github/followers/Ramasai88?style=for-the-badge&logo=github&label=Followers&color=6D5DFB" alt="GitHub followers" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Ramasai88&style=for-the-badge&color=7C3AED" alt="Profile views" />
+</p>01 // ABOUT_ME
+I'm a Computer Science student at KL University who enjoys turning ideas into practical software. My interests include full-stack development, backend engineering, and applying AI to real-world problems.
+- 💻 I build web applications and work across frontend and backend development.
+- 🧠 I'm exploring AI-powered applications, Retrieval-Augmented Generation (RAG), and intelligent systems.
+- 🔐 I’m interested in application security and the systems that make digital communication more trustworthy.
+- 🚀 I enjoy learning by building, testing, and improving real projects.
+02 // FEATURED_PROJECTS
+These are the projects I want visitors to notice first — each explores a different engineering problem, from knowledge retrieval and email security to digital capacity building.
+🤖 01. RAG — Retrieval-Augmented Generation
+A project exploring how Large Language Models can answer questions using retrieved, relevant information instead of relying only on model-generated knowledge.
+- Core idea: Retrieve useful context from a knowledge source and use it to generate more relevant, context-grounded responses.
+- Focus: Document/knowledge retrieval, contextual question answering, and connecting retrieval with generative AI.
+- Why it matters: Helps make AI responses more traceable to the information supplied to the system.
+<p>
+  <a href="https://github.com/search?q=user%3ARamasai88+RAG&type=repositories">
+    <img src="https://img.shields.io/badge/VIEW-RAG%20PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Find RAG project" />
+  </a>
+</p>🛡️ 02. Email Spam Detection & Authentication Analysis
+More than a conventional spam classifier, this project brings together email-content analysis and checks related to email authentication protocols. The goal is to assess suspicious messages while also considering whether the sending domain can be authenticated.
+- Spam analysis: Identify suspicious or unwanted email content.
+- Authentication checks: Examine email authentication signals associated with SPF, DKIM, and DMARC.
+- Security perspective: Consider both message-level warning signs and sender/domain authentication results when assessing an email.
+- Why it matters: A message can look convincing while using a spoofed or unauthenticated sender. Combining content analysis with authentication signals gives a more useful security picture than a basic spam/ham label alone.
+<p>
+  <a href="https://github.com/search?q=user%3ARamasai88+email+spam&type=repositories">
+    <img src="https://img.shields.io/badge/VIEW-EMAIL%20SECURITY%20PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Find email security project" />
+  </a>
+</p>🎓 03. Capacity Connect
+A digital capacity-building project focused on bringing learning and skill-development activities into a more organized digital experience.
+- Core idea: Support capacity-building through a centralized platform rather than disconnected processes.
+- Focus: Learning, skill development, and making capacity-building workflows easier to manage.
+- Why it matters: Helps make development activities more structured and easier to follow.
+<p>
+  <a href="https://github.com/search?q=user%3ARamasai88+Capacity+Connect&type=repositories">
+    <img src="https://img.shields.io/badge/VIEW-CAPACITY%20CONNECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Find Capacity Connect project" />
+  </a>
+</p>03 // TECH_STACK
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ramasai88&label=Profile%20views&color=0e75b6&style=flat" alt="Ramasai88" />
+  <img src="https://skillicons.dev/icons?i=java,spring,js,react,html,css,tailwind,python,mysql,git,github,vscode" alt="Technologies and tools" />
+</p><p align="center">
+  <sub>Technologies I use and continue to develop through coursework and projects.</sub>
+</p>04 // GITHUB_ACTIVITY
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ramasai88&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ramasai88&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Most used languages" />
+</p><p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ramasai88&theme=tokyonight&hide_border=true" width="96%" alt="GitHub contribution streak" />
+</p><p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ramasai88&theme=tokyonight" width="96%" alt="GitHub contribution summary" />
+</p>05 // MORE_FROM_MY_GITHUB
+I also use GitHub to document coursework, programming practice, and smaller experiments. One example is my collection of Design and Analysis of Algorithms implementations in C.
+<p>
+  <a href="https://github.com/Ramasai88/Design_and_Analysis_of_Algorithms">
+    <img src="https://img.shields.io/badge/EXPLORE-ALGORITHM%20IMPLEMENTATIONS-334155?style=for-the-badge&logo=github&logoColor=white" alt="Explore algorithm implementations" />
+  </a>
+  <a href="https://github.com/Ramasai88?tab=repositories">
+    <img src="https://img.shields.io/badge/VIEW-ALL%20REPOSITORIES-334155?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" />
+  </a>
+</p>06 // CONTRIBUTION_GRAPH
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ramasai88/Ramasai88/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
+</p><p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:4F46E5,100:0D1117&height=110&section=footer" width="100%" alt="" />
+</p><p align="center">
+  <b>Thanks for visiting my profile!</b><br />
+  <sub><code>while (learning) { build(); improve(); repeat(); }</code></sub>
 </p>
-
-
-
-## 🧠 About Me
-- 🎓 BTech Student focused on Software Development & AI  
-- 🤖 Currently working on Machine Learning projects  
-- ⚙️ Building backend systems using Java & Spring Boot  
-- 🌱 Learning Full Stack Development & System Design  
-- 💬 Ask me about Java, Spring Boot, REST APIs  
-- 📫 Email: ramsaihanumanthu26@gmail.com  
-
-
-
-## 🛠️ Tech Stack
-
-### 💻 Languages
-<a href="https://www.java.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=java" />
-</a>
-<a href="https://www.python.org/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=python" />
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-  <img src="https://skillicons.dev/icons?i=js" />
-</a>
-<a href="https://en.cppreference.com/w/c" target="_blank">
-  <img src="https://skillicons.dev/icons?i=c" />
-</a>
-
----
-
-### ⚙️ Backend
-<a href="https://spring.io/projects/spring-boot" target="_blank">
-  <img src="https://skillicons.dev/icons?i=spring" />
-</a>
-
----
-
-### 🎨 Frontend
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
-  <img src="https://skillicons.dev/icons?i=html" />
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
-  <img src="https://skillicons.dev/icons?i=css" />
-</a>
-<a href="https://react.dev/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=react" />
-</a>
-<a href="https://tailwindcss.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=tailwind" />
-</a>
-
----
-
-### 🗄️ Database
-<a href="https://www.mysql.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=mysql" />
-</a>
-<a href="https://www.postgresql.org/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=postgres" />
-</a>
-<a href="https://www.mongodb.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=mongodb" />
-</a>
-
----
-
-### 🧰 Tools & Platforms
-<a href="https://git-scm.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=git" />
-</a>
-<a href="https://github.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=github" />
-</a>
-<a href="https://www.postman.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=postman" />
-</a>
-<a href="https://www.docker.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=docker" />
-</a>
-<a href="https://www.linux.org/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linux" />
-</a>
-<a href="https://aws.amazon.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=aws" />
-</a>
-<a href="https://www.figma.com/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=figma" />
-</a>
-
-
-## 🚀 Projects
--  Smart Education Platform  
--  Expense Tracker (Java Application)  
--  Telegram Study Assistant Bot  
-
-
-
-## 🎯 Current Focus
-- 🚀 Building real-world backend applications  
-- 🤖 Learning AI & Machine Learning deeply  
-- 🧠 Improving DSA & problem-solving skills  
-- ⚡ Moving towards production-level development  
-
-
-
-## 🌐 Connect With Me
-- 💼 LinkedIn: https://www.linkedin.com/in/kramasai/  
-- 💻 GitHub: https://github.com/Ramasai88  
-
-
-
-## 💬 Quote
-> I focus on building systems, not just writing code.
-
-⭐️ From Ramasai
